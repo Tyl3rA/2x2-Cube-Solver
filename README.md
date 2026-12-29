@@ -15,4 +15,4 @@ Each letter represents a face of the cube.
 
 A standalone letter means turn that face 90 degrees clockwise, a letter followed by a ' symbol means 90 degrees counter-clockwise, and a letter followed by a 2 means a 180 degree turn. The turns are done relative to looking straight on the face, not from your current perspective.
 
-More details can be found <a target="_blank" href="https://cubingcompass.com/en/notation/2x2x2">here</a>.
+More details and an interactive viewer can be found <a target="_blank" href="https://cubingcompass.com/en/notation/2x2x2">here</a>.
