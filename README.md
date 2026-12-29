@@ -1,5 +1,5 @@
 # 2x2-Cube-Solver
-A small Flipper Zero application to generate a solution to solve a 2x2x2 cube
+A small Flipper Zero application to generate a solution to solve a 2x2x2 cube.
 
 ## Usage
 Input the sticker colors of each face. Since there is no centers on a 2x2, keep track of which face you choose to be the front and top. Once that is done for all six sides, click the solve button and follow the notation moves to solve the cube. Do the solution with the same orientation as the input, with the same face facing you and on the top that you started with. Once the solution is displayed, short press the back button to go back and re-input faces or long press to exit the app.
